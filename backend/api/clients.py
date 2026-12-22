@@ -3,7 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
 from backend.database import get_db
-from backend.models.client import Client
+from backend.models.clients import Client
 from backend.models.session import Session as SessionModel
 from backend.schemas.client import ClientCreate, ClientResponse
 from backend.schemas.session import SessionResponse
